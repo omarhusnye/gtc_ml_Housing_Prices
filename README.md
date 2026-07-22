@@ -90,5 +90,5 @@ joblib.dump(best_rf, "best_rf_model.pkl")
 ---
 
 ## 👨‍💻 Author
-- Developed by **Omar Husnye**  
+- Developed by **Omar Hosni**  
 - 📧 Contact: [omarhusnye6@gmail.com]  
